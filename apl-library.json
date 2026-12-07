@@ -2,7 +2,7 @@
   "name": "cmake_build_extension",
   "package": "cmake-build-extension",
   "version": "1.0.0",
-  "title": "مكتبة cmake_build_extension — مكتبة cmake_build_extension للغة APL للغة APL",
+  "title": "مكتبة cmake_build_extension للغة APL",
   "description": "مكتبة cmake_build_extension للغة APL. كلمات عربية للغة APL تلف حزمة cmake_build_extension.",
   "entry": "cmake_build_extension_funcs.py",
   "license": "PSF-2.0",
