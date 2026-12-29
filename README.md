@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة cmake_build_extension للغة APL
 
 مكتبة cmake_build_extension للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cmake_build_extension`.
